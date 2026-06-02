@@ -1,3 +1,21 @@
+"""
+==========================================================================
+                    Sistema de control de inventario
+==========================================================================
+Funcionalidades:
+
+✔️ Menú interactivo para que el usuario elija acciones
+✔️ Registro de múltiples productos sin un limite predefinido
+✔️ Eliminación de productos del inventario
+✔️ Visualización del inventario actualizado
+✔️ Creación de funciones (def) para modularizar el código
+✔️ Generación del inventario en formato PDF
+✔️ Uso de docstrings para documentar cada función
+✔️ Organización del código para mayor claridad y mantenibilidad
+✔️ Separación de responsabilidades: cada función tiene una única tarea
+
+Author: JenniferP-dev
+"""
 # -> Crear una lista vacía
 lista_productos = []
 
@@ -96,7 +114,16 @@ def mostrar_inventario():
             print("-" * 60)      
 
 def generar_informe():
+    """ Función generar informe
+    Genera el informe del inventario en formato PDF con una plantilla predefinida.  
+
+    Args:
+        None
+
+    Return:
+        Non
     
+    """
     from fpdf import FPDF
     from PyPDF2 import PdfReader, PdfWriter
     import io
